@@ -1,0 +1,4 @@
+rqalpha>=5.6.4.1
+akshare>=1.13.95
+pandas>=2.0.0
+matplotlib>=3.8.0
