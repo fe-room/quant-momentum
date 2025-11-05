@@ -9,9 +9,6 @@ HIST_DIR = os.path.join(DATA_DIR, "stock_hist")
 os.makedirs(HIST_DIR, exist_ok=True)
 
 class MomentumStrategy:
-    """
-    RQAlpha 5.x 风格的策略类（带数据缓存）
-    """
 
     def __init__(self, config):
         self.top_n = 20
