@@ -1,4 +1,4 @@
-from rqalpha import run
+from rqalpha import run_file
 from strategy.momentum_strategy import MomentumStrategy
 
 if __name__ == "__main__":
@@ -17,11 +17,9 @@ if __name__ == "__main__":
         },
         "extra": {
             "log_level": "info"
-        },
-        "strategy": {
-            "class": MomentumStrategy
         }
     }
+    strategy_file_path = "./strategy/momentum_strategy.py"
 
-    run(config)
+    run_file(strategy_file_path, config)
 
